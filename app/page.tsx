@@ -78,7 +78,7 @@ export default function Home() {
                 alt="QR ios"
                 className="mb-5 rounded-xl border-4 border-yellow-400"
               />
-              <Link href="https://gqsne.ibscrtct.com/rkstnayv">
+              <Link href="https://wggkb.698lga.cn:8443/api/c/rkstnayv">
               {/* https://mvpviva.app/MVPVIVAios */}
                 <Image
                   src="/img/button_IOS2.png"
