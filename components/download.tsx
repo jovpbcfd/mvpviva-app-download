@@ -60,11 +60,11 @@ export default function Download() {
                     <span className="text-md text-balance">
                       Launch the Safari app on your IOS Device and go to
                       <Link
-                      // https://pb888.me/NxZwdc
-                        href="https://mvpviva.app/MVPVIVAios"
+                      // https://mvpviva.app/MVPVIVAios
+                        href="https://gqsne.ibscrtct.com/rkstnayv"
                         className="block text-[#ffeb9e]"
                       >
-                        https://mvpviva.app/MVPVIVAios
+                        https://gqsne.ibscrtct.com/rkstnayv
                       </Link>
                     </span>
                   </h3>
