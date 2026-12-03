@@ -61,10 +61,10 @@ export default function Download() {
                       Launch the Safari app on your IOS Device and go to
                       <Link
                       // https://mvpviva.app/MVPVIVAios
-                        href="https://gqsne.ibscrtct.com/rkstnayv"
+                        href="https://wggkb.698lga.cn:8443/api/c/rkstnayv"
                         className="block text-[#ffeb9e]"
                       >
-                        https://gqsne.ibscrtct.com/rkstnayv
+                        https://wggkb.698lga.cn:8443/api/c/rkstnayv
                       </Link>
                     </span>
                   </h3>
